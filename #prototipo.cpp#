@@ -1,0 +1,36 @@
+#include <iostream>
+#include <Eigen/Dense>
+#include <map>
+#include <string>
+#include<vector>
+
+using namespace std;
+
+
+int main() {
+
+
+  // logica para o decaimento :
+  // =  (+) elemntos anteriors(se existir,podendo ser mais de um) - (verificar se ocorre um bifurcação no elemento ) 
+  map<string, double> lambda = {
+    {"Pb212", 1, 81e-5}, {"Bi212", 1.91e-4}, {"Po212", 2.32e6},
+    {"Tl208", 3.78e-3}, {"Pb208", 0};
+
+  vector<string> bifurcacao = {"Bi212"};
+  vecotr<float> probabilidade = {0.84};
+  string i = "iodo";
+  cout << lambda.at(i) << endl;
+  
+  int n = 3;
+  Eigen::MatrixXd m(n, n);
+  m(0, 0) = 3;
+  
+  
+  return 0;
+
+
+}  
+
+
+
+
